@@ -43,4 +43,5 @@ This mod replaces the vanilla localisation strings for player/merc character nam
 Currently the mod only replaces the names for the English localisation. Other languages will continue to use the vanilla set of names. If anyone wants to contribute localised versions in another language, let me know.
 
 ## Acknowledgements
-Many thanks to the modders on the Owlcat Dicord, but particularly microsoftenator2022 and Kurufinve.
+* Many thanks to the modders on the Owlcat Dicord, but particularly microsoftenator2022 and Kurufinve.
+* Russian translation supplied by JorianGrayd/MRokatansky.
